@@ -17,7 +17,7 @@ GEM
     newrelic_plugin (1.0.2)
       faraday (>= 0.8.1)
       json
-    thor (0.18.1)
+    thor (1.4.0)
 
 PLATFORMS
   ruby
